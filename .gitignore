@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+node_modules/
+.next/
+backend/python/model/
+*.pyc
+.DS_Store
